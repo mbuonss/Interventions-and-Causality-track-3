@@ -19,7 +19,7 @@ class ErrorTaxonomy
             categorized[cat].append(err)
 
         report = "REPORT:\n"
-        for category, cat_errora in categorized.items():
+        for category, cat_errors in categorized.items():
             report += f"\nCategory: [{category}] ({len(cat_errors)} errors)1n"
             for err in cat_errors:
                 report += f" - Input: '{err['input_txt']}' | Predicted: {err['predicted']} | Expected: {err['ground_truth']}\n"
