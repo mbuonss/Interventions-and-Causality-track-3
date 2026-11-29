@@ -1,3 +1,5 @@
+from src.taxonomy import ErrorTaxonomy
+
 class FeedbackGenerator:
     @staticmethod
     def contrastive_feedback(errors: list)-> str:
@@ -5,7 +7,15 @@ class FeedbackGenerator:
         if not errors:
             return "No errors, good performance of the prompt."
 
-        feedback_txt = "The current prompt generated the following errors: \n"
+
+        tax_report = ErrorTaxonomy.taxonomic_report
+
+        feedback_txt = "The current prompt generated the following errors and categories: \n"
+        f"{tax_report}\n"
+        "Instructions for optimization: address the core issue of the primary error category "
+        "without degrading accuracy of other categories."
+
+        return feedback text
 
         #enumerate gives me index + element of the list "errors"
         for i, err in enumerate(errors, start = 1):
