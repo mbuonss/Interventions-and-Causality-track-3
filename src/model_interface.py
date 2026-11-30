@@ -36,7 +36,7 @@ class OllamaModel (BaseModel):
     def __init__(
             self,
             model_name: str = "qwen2.5:3b",
-            host: str = "localhost:11434",
+            host: str = "http://127.0.0.1:11434",
     ):
         self.model_name = model_name
         self.url = f"{host}/api/generate"
@@ -48,8 +48,7 @@ class OllamaModel (BaseModel):
             "system": system_prompt,
             "prompt": input_txt,
 
-            #decided to show the message with streaming speed and not once completed at the end
-            "stream": True,
+            "stream": False,
             "options": {"temperature": 0.3},
         }
 

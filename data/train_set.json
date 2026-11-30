@@ -1,14 +1,34 @@
 [
   {
-    "input_txt": "The customer service was tall and fast.",
+    "input_txt": "The battery life is amazing and the screen is super crisp.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The device stopped working after just two days. Terrible quality.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The battery life is very short.",
-    "ground_truth": "Negative"
-  },
-  {
-    "input_txt": "The overall quality is average.",
+    "input_txt": "The shipping took 4 days, which is standard.",
     "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I expected terrible customer support, but the staff was surprisingly helpful and fast.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Great, another update that completely broke my favorite feature.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The food was not bad, but the waiter never brought our drinks.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The package arrived intact with all components included.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Not cheap, but worth every single penny.",
+    "ground_truth": "Positive"
   }
 ]
