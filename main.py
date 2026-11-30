@@ -15,7 +15,7 @@ def main():
 
     current_prompt = "Classify sentiment of text as 'Positive', 'Negative', or 'Neutral'"
 
-    max_iterations = 3
+    max_iterations = 5
     iteration = 1
     target_accuracy = 1.0
 
@@ -36,6 +36,8 @@ def main():
             break
 
         print(f"Errors: {len(results['errors'])}")
+
+        print_err_detail(results['errors'])
 
         memory.add_record(
             iteration,
@@ -70,7 +72,7 @@ def main():
     print(f"Final Prompt: '{current_prompt}'")
 
 
-def run_eval(s_prompt: str, model: MockModel, dataset: list) -> dict:
+def run_eval(s_prompt: str, model: OllamaModel, dataset: list) -> dict:
     predictions = []
     for sample in dataset:
         pred = model.generate(s_prompt, sample["input_txt"])
@@ -78,6 +80,14 @@ def run_eval(s_prompt: str, model: MockModel, dataset: list) -> dict:
 
     return Evaluator.evaluate_dataset(predictions, dataset)
 
+#decided to print every error
+def print_err_detail(errors: list):
+    print("Error details: ")
+    for i, err in enumerate(errors, 1):
+        print(f"\n | Error #{i}:")
+        print(f"   │   Input:        \"{err['input_txt']}\"")
+        print(f"   │   Predicted:    '{err['predicted']}'")
+        print(f"   │   Ground Truth: '{err['ground_truth']}'\n")
 
 if __name__ == "__main__":
     main()

@@ -10,9 +10,13 @@ class PromptOptimizer:
             f"{history_summary}\n"
             f"Current system prompt: '{current_prompt}'\n"
             f"Feedback on errors: '{feedback}'\n"
-            "Task is: Write and optimized and revised system prompt that fixes the errors. "
-            "Analyze past iterations to avoid repeating failed patterns or wording. "
-            "Return ONLY the new system prompt text, without extra explanation."
+            "Task: Write a revised system prompt that explicitly solves the categorized errors above.\n\n"
+            "CRITICAL RULES:\n"
+            "CRITICAL RULES FOR THE SYSTEM PROMPT YOU GENERATE:\n"
+            "1. Include clear rules for edge-cases (e.g., contrastive negation, sarcasm, resignation vs neutral).\n"
+            "2. ABSOLUTE MANDATE: The generated prompt MUST end with a strict instruction ordering the model to output ONLY the exact label ('Positive', 'Negative', or 'Neutral') without any reasoning, preamble, explanation, or punctuation.\n"
+            "3. Do NOT make minor changes like adding 'the text' or 'given text'. Add real classification logic.\n"
+            "4. Return ONLY the raw revised system prompt text itself."
         )
 
         new_prompt = self.model.generate(
