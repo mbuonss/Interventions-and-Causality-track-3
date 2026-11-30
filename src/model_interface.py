@@ -44,7 +44,7 @@ class OllamaModel (BaseModel):
     #generation of answers
     def generate(self, system_prompt: str, input_txt: str) -> str:
         prompt_pld = {
-            "model": self.model_namem,
+            "model": self.model_name,
             "system": system_prompt,
             "prompt": input_txt,
 
