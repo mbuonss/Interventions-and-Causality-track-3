@@ -6,7 +6,7 @@ from src.optimizer import PromptOptimizer
 from src.memory import MemoryOptimizer
 
 def main():
-    train_loader = DatasetLoader("data/train_set.json")
+    train_loader = DatasetLoader("data/train_set_v2.json")
     train_dataset = train_loader.load()
 
     test_loader = DatasetLoader("data/test_set.json")
@@ -73,7 +73,7 @@ def main():
         # print(f"Errors: {len(results_2['errors'])}")
 
     print("-- Automatic prompt optimization ENDING LOOP --")
-    print(f"Final Prompt: '{current_prompt}'\n\n")
+    print(f"\nFinal Prompt: '{current_prompt}'\n\n")
 
     final_opt_prompt = current_prompt
 
@@ -86,7 +86,9 @@ def main():
     print("Evaluating Final Optimized Prompt on Test Set...")
     optimized_test_results = run_eval(final_opt_prompt, model, test_dataset)
     print(f"---> Final Optimized Test Accuracy: {optimized_test_results['accuracy'] * 100:.1f}%\n")
-
+    if optimized_test_results["errors"]:
+        print("\n--- Errors with Final Optimized Prompt on Test Set ---")
+        print_err_detail(optimized_test_results["errors"])
 
 def run_eval(s_prompt: str, model: OllamaModel, dataset: list) -> dict:
     predictions = []
@@ -100,7 +102,7 @@ def run_eval(s_prompt: str, model: OllamaModel, dataset: list) -> dict:
 def print_err_detail(errors: list):
     print("Error details: ")
     for i, err in enumerate(errors, 1):
-        print(f"\n | Error #{i}:")
+        print(f" | Error #{i}:")
         print(f"   │   Input:        \"{err['input_txt']}\"")
         print(f"   │   Predicted:    '{err['predicted']}'")
         print(f"   │   Ground Truth: '{err['ground_truth']}'\n")

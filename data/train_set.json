@@ -30,5 +30,33 @@
   {
     "input_txt": "Not cheap, but worth every single penny.",
     "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Destroyed screen, buttons not functioning. I guess that's it, nothing much, not so bad.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The service wasn't awful, but waiting an hour for the check ruined the experience.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The smartphone chassis is composed of glass and aluminum.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "It's not that I dislike the design, but the ergonomics feel awkward in hand.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Absolute perfection! Couldn't have asked for a better experience.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Oh wonderful, another system crash right when I was about to save.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The store opened in 2018 and offers multiple payment options.",
+    "ground_truth": "Neutral"
   }
 ]
