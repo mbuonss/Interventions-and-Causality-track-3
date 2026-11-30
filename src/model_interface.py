@@ -47,6 +47,22 @@ class OllamaModel (BaseModel):
             "model": self.model_namem,
             "system": system_prompt,
             "prompt": input_txt,
+
+            #decided to show the message with streaming speed and not once completed at the end
             "stream": True,
             "options": {"temperature": 0.3},
         }
+
+        data = json.dumps(prompt_pld).encode("utf-8")
+        req = urllib.request.Request(
+            self.url, data=data, headers={"Content-Type": "application/json"}
+        )
+
+        #dealing with connection errors
+        try:
+            with urllib.request.urlopen(req) as response:
+                result = json.loads(response.read().decode("utf-8"))
+                return result.get("response", "").strip()
+        except Exception as e:
+            print(f"[OllamaModel Error]: Cant' connecto to Ollama: {e}")
+            return "Error: LLM Generation failed"
