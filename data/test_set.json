@@ -1,0 +1,82 @@
+[
+  {
+    "input_txt": "The battery life is stellar, lasting easily over two full days of heavy use.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The phone arrived with a completely shattered display. Unusable right out of the box.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The package contains one micro-USB cable, a user manual, and the device itself.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I was skeptical about the refurbished condition, but it looks and performs like new.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Oh brilliant, another software update that drains my battery in two hours.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The service wasn't terrible, but we waited nearly an hour just to get our check.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The flight duration is 3 hours and 45 minutes according to the schedule.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Not cheap by any means, but the build quality makes it worth the investment.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Scratched body, loose volume buttons. Well, I suppose it still turns on, so whatever.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "It's not that I dislike the design, but the ergonomics feel awkward in hand.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The laptop chassis is made of aluminum alloy and weighs 1.4 kg.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Fastest delivery I have ever experienced on this platform!",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Awesome, the package was dropped right in the mud outside my door.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The noise cancellation is far from impressionable, yet the audio clarity is decent.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I wouldn't say it's a complete failure, but it certainly doesn't live up to the hype.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The dimensions of the monitor are 61.4 cm in width and 36.5 cm in height.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Exceeded all my expectations in terms of speed and stability.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Customer support took 3 days to reply, but they resolved the issue completely.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I guess it will do for now, nothing special to write home about.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The UI looks modern, but the endless bugs make everyday use a chore.",
+    "ground_truth": "Negative"
+  }
+]

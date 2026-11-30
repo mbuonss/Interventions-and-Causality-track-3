@@ -30,9 +30,5 @@
   {
     "input_txt": "Not cheap, but worth every single penny.",
     "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Destroyed screen, buttons not functioning. I guess that's it, nothing much, not so bad.",
-    "ground_truth": "Neutral"
   }
 ]
