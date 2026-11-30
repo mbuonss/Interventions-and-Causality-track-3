@@ -9,7 +9,7 @@ class BaseModel(ABC):
     def generate(self, system_prompt: str, input_txt: str) -> str:
         pass
 
-
+#old mock model
 class MockModel(BaseModel):
     def __init__(self):
         #mock dictionary for tests

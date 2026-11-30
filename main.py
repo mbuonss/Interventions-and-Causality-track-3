@@ -1,6 +1,6 @@
 from src.data_loader import DatasetLoader
 from src.evaluator import Evaluator
-from src.model_interface import MockModel
+from src.model_interface import MockModel, OllamaModel
 from src.feedback_generator import FeedbackGenerator
 from src.optimizer import PromptOptimizer
 from src.memory import MemoryOptimizer
@@ -9,7 +9,7 @@ def main():
     loader = DatasetLoader("data/train_set.json")
     dataset = loader.load()
 
-    model = MockModel()
+    model = OllamaModel(model_name="qwen2.5:3b")
     optimizer = PromptOptimizer(model)
     memory = MemoryOptimizer()
 
