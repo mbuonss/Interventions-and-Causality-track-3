@@ -1,5 +1,7 @@
 #imports for abstract interfaces
 from abc import ABC, abstractmethod
+import json
+import urllib.request
 
 class BaseModel(ABC):
     #everyone that uses basemodel must use this method
@@ -26,3 +28,25 @@ class MockModel(BaseModel):
             if key in input_txt.lower():
                 return value
         return "Positive"
+
+
+#llm ollama class
+class OllamaModel (BaseModel):
+
+    def __init__(
+            self,
+            model_name: str = "qwen2.5:3b",
+            host: str = "localhost:11434",
+    ):
+        self.model_name = model_name
+        self.url = f"{host}/api/generate"
+
+    #generation of answers
+    def generate(self, system_prompt: str, input_txt: str) -> str:
+        prompt_pld = {
+            "model": self.model_namem,
+            "system": system_prompt,
+            "prompt": input_txt,
+            "stream": True,
+            "options": {"temperature": 0.3},
+        }
