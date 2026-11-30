@@ -1,31 +1,35 @@
 from src.data_loader import DatasetLoader
 from src.evaluator import Evaluator
-from src.model_interface import MockModel, OllamaModel
+from src.model_interface import OllamaModel
 from src.feedback_generator import FeedbackGenerator
 from src.optimizer import PromptOptimizer
 from src.memory import MemoryOptimizer
 
 def main():
-    loader = DatasetLoader("data/train_set.json")
-    dataset = loader.load()
+    train_loader = DatasetLoader("data/train_set.json")
+    train_dataset = train_loader.load()
+
+    test_loader = DatasetLoader("data/test_set.json")
+    test_dataset = test_loader.load()
 
     model = OllamaModel(model_name="qwen2.5:3b")
     optimizer = PromptOptimizer(model)
     memory = MemoryOptimizer()
 
-    current_prompt = "Classify sentiment of text as 'Positive', 'Negative', or 'Neutral'"
+    initial_prompt = "Classify sentiment of text as 'Positive', 'Negative', or 'Neutral'"
+    current_prompt = initial_prompt
 
     max_iterations = 5
     iteration = 1
     target_accuracy = 1.0
 
-    print("-- Automatic prompt optimization STARTING LOOP --")
+    print("-- Automatic prompt optimization (TRAIN, PHASE 1) STARTING LOOP --")
 
     while iteration <= max_iterations:
         print(f"Iteration number {iteration}")
         print(f"Current Prompt: '{current_prompt}'")
 
-        results = run_eval(current_prompt, model, dataset)
+        results = run_eval(current_prompt, model, train_dataset)
         acc = results['accuracy']
         # print("[Test Evaluation n.1]")
 
@@ -69,7 +73,19 @@ def main():
         # print(f"Errors: {len(results_2['errors'])}")
 
     print("-- Automatic prompt optimization ENDING LOOP --")
-    print(f"Final Prompt: '{current_prompt}'")
+    print(f"Final Prompt: '{current_prompt}'\n\n")
+
+    final_opt_prompt = current_prompt
+
+    print("-- Automatic prompt optimization (TEST, PHASE 2) STARTING LOOP --")
+
+    print("Evaluating Initial Baseline Prompt on Test Set...")
+    base_test_results = run_eval(initial_prompt, model, test_dataset)
+    print(f"---> Base Test Accuracy: {base_test_results['accuracy'] * 100:.1f}%\n")
+
+    print("Evaluating Final Optimized Prompt on Test Set...")
+    optimized_test_results = run_eval(final_opt_prompt, model, test_dataset)
+    print(f"---> Final Optimized Test Accuracy: {optimized_test_results['accuracy'] * 100:.1f}%\n")
 
 
 def run_eval(s_prompt: str, model: OllamaModel, dataset: list) -> dict:
