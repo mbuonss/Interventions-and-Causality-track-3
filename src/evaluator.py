@@ -1,3 +1,5 @@
+from sklearn.metrics import accuracy_score, f1_score, confusion_matrix, classification_report
+
 class Evaluator:
 
     #cleaning text and extracting final answer
@@ -47,15 +49,31 @@ class Evaluator:
         total_count = len(dataset)
         errors = []
 
+        labels = ["Positive", "Negative", "Neutral"]
+        y_true = []
+        y_pred = []
+
+        #already good answers count
+        already_nice_count = 0
+
         for pred_raw, sample in zip(predictions, dataset):
             gt = sample["ground_truth"]
             input_txt = sample["input_txt"]
 
+            #(format adherence rate)
+            if str(pred_raw).strip().capitalize() in labels:
+               already_nice_count += 1
+
             parsed_pred = Evaluator.extract_text(pred_raw)
+
+            y_true.append(gt)
+
+            #if prediction is not in the 3 official labels, fallback
+            clean_label = parsed_pred if parsed_pred in labels else "Neutral"
+            y_pred.append(clean_label)
 
             if Evaluator.is_correct(parsed_pred, gt):
                 correct_count += 1
-
             else:
                 errors.append({
                     "input_txt": input_txt,
@@ -64,10 +82,35 @@ class Evaluator:
                 })
 
         accuracy = correct_count/total_count if total_count > 0 else 0.0
+        format_adherence = (already_nice_count/total_count * 100.0) if total_count > 0 else 0.0
+
+        macro_f1 = f1_score(y_true, y_pred, average="macro", labels=labels) * 100.0 if total_count > 0 else 0.0
+        cm = confusion_matrix(y_true, y_pred, labels=labels) if total_count > 0 else []
 
         return {
             "accuracy": accuracy,
+            "macro_f1": macro_f1,
+            "format_adherence": format_adherence,
+            "confusion_matrix": cm,
             "correct_count": correct_count,
             "total_count": total_count,
             "errors": errors
         }
+
+
+    @staticmethod
+    def print_evaluation_report(results: dict, title: str = "Evaluation Report"):
+        print(f"\n- {title} -")
+        print(f"Accuracy: {results['accuracy'] * 100:.2f}%")
+        print(f"Macro F1-Score: {results['macro_f1']:.2f}%")
+        print(f"Format Adherence Rate: {results['format_adherence']:.2f}%")
+        print(f"Correct: {results['correct_count']}/{results['total_count']}")
+
+        cm = results.get("confusion_matrix", [])
+        if len(cm) > 0:
+            print("\nConfusion Matrix (Rows: True, Cols: Pred):")
+            print("               Pos   Neg   Neu")
+            print(f"  Positive  :  {cm[0][0]:<5}{cm[0][1]:<5}{cm[0][2]:<5}")
+            print(f"  Negative  :  {cm[1][0]:<5}{cm[1][1]:<5}{cm[1][2]:<5}")
+            print(f"  Neutral   :  {cm[2][0]:<5}{cm[2][1]:<5}{cm[2][2]:<5}")
+        print("- REPORT FINISHED -\n")

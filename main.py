@@ -33,7 +33,8 @@ def main():
         acc = results['accuracy']
         # print("[Test Evaluation n.1]")
 
-        print(f"Accuracy: {results['accuracy'] * 100:.1f}%")
+        Evaluator.print_evaluation_report(results, title=f"Train Evaluation - Iteration {iteration}")
+        # print(f"Accuracy: {results['accuracy'] * 100:.1f}%")
 
         if acc >= target_accuracy:
             print("\nAccuracy reached, optimization stopped.")
@@ -81,11 +82,14 @@ def main():
 
     print("Evaluating Initial Baseline Prompt on Test Set...")
     base_test_results = run_eval(initial_prompt, model, test_dataset)
-    print(f"---> Base Test Accuracy: {base_test_results['accuracy'] * 100:.1f}%\n")
+    # print(f"---> Base Test Accuracy: {base_test_results['accuracy'] * 100:.1f}%\n")
+    Evaluator.print_evaluation_report(base_test_results, title="Baseline (T0) - Held-Out Test Set")
 
     print("Evaluating Final Optimized Prompt on Test Set...")
     optimized_test_results = run_eval(final_opt_prompt, model, test_dataset)
-    print(f"---> Final Optimized Test Accuracy: {optimized_test_results['accuracy'] * 100:.1f}%\n")
+    Evaluator.print_evaluation_report(optimized_test_results, title="Optimized APO (T1) - Held-Out Test Set")
+    # print(f"---> Final Optimized Test Accuracy: {optimized_test_results['accuracy'] * 100:.1f}%\n")
+
     if optimized_test_results["errors"]:
         print("\n--- Errors with Final Optimized Prompt on Test Set ---")
         print_err_detail(optimized_test_results["errors"])
