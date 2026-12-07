@@ -1,0 +1,402 @@
+[
+  {
+    "input_txt": "Not authentic whatsoever.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The acting by the over-25s lacks spark , with Csokas particularly unconnected .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I dropped it at 8 a.m. this morning, and it was finished only after 1 p.m.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "A romantic comedy that operates by the rules of its own self-contained universe .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I was stuck.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Disappointed by the lack of quality in restaurant purveyors' pasta offerings, Steve started to make his own pasta.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Thanks for reading!",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I asked how much did I owe them..",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "This place kills it.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I just got off the phone with I believe to be the office manager for Sunbrite dental.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I had a party planned for 500 people.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Our server had our grill switched out about 3x just to keep our food from burning from each different flavor of sauce, they were definitely on top of that.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "This guy Tyler is  HOT MESS.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "However, I've read a couple of accounts which described inattentive service.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Dissing a Bond movie is quite like calling a dog stupid , but when it has the temerity to run over two hours , you feel like winding up with a kick .",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I had very slow service the last time I came here but shook it off and popped in before work.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I don't think they clean it at all.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Have tried The Forester, One Red Door, and simple cheeseburger.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "We were only moving 1 King bed, sofa, dining table + 10 chairs, 3 bar stools and some other various items.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Yes, it is a bit pricey and I would go a lot more if it weren't so much.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "They had a combination of pork & coriander and shrimp & pork dumplings and they were delicious.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "It takes this never-ending confusion and hatred , puts a human face on it , evokes shame among all who are party to it and even promotes understanding .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "They put them under a purgula that you would put in your backyard and it makes the store look pretty sharp.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Tonight I ordered through Urber Eats, long business day...",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The tortillas came after our waters.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "We got there at around 7pm and their first available seating for 2 was at 9:30.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "This message is directed solely to the management of this restaurant.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The Pianist is a fine valedictory work for Polanski , made richer by his own experiences , making his other movies somehow richer in the bargain .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Paper towels or hand dryers in the bathrooms?",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "You tell them which ingredients you want, they put them all in a bowl, and cook in a soup with your broth of choice.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "A deceivingly simple film , one that grows in power in retrospect .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I don't want to waste my time or more money in Illinois if I won't like them.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "My hair was super dry, careless cut can be told next day.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "We were helped by a woman who clearly didn't know what was going on in her own store.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "When we were on one side of the shop she was there.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Of course, the item we picked was out of stock yet they had one on the floor.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Pictures attached.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I have gone with my boyfriend and my niece on multiple occasions and the people they got weren't as great or personable.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I rented a pick-up to transport a piece of furniture.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "It is rare to get good customer service here.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "It 's push-the-limits teen comedy , the type written by people who ca n't come up with legitimate funny , and it 's used so extensively that good bits are hopelessly overshadowed .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Thurman and Lewis are hilarious throughout .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "We hit the Rexdale and Martin Grove location after picking up our son Christmas Eve from Pearson and not much was open at all.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I was expecting a cold hard casserole and I wasn't disappointed",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Our waitress cooked our beef perfectly but she said we could cook it if we want, but we didn't.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The octopus was too wet.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "A graceless , witless attempt at mating Some Like It Hot with the WWII espionage thriller .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The fight scenes are fun , but it grows tedious .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Saw their menu for breakfast and was pleased to see they had an option for fruit and a half sandwich.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "You've been warned!",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I get my eggs over hard usually so I was surprised by this.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Not a good place to watch a game outside - most of the TVs are inside.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Full of profound , real-life moments that anyone can relate to , it deserves a wide audience .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Server took drink orders and delivered them 10 minutes later-one being something we didn't order.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Christians sensitive to a reductionist view of their Lord as a luv-spreading Dr. Feelgood or omnipotent slacker will feel vastly more affronted than secularists , who might even praise God for delivering such an instant camp classic .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "(I hate when I go to salons and they try to nail you with tons of $$$ products).",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "So stupid , so ill-conceived , so badly drawn , it created whole new levels of ugly .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I was attending a play at container park and decided to try cheffinis.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "[we tipped very well that night] The guy making our food brought us our food and engaged us in a friendly chat for about 15 minutes [much needed to restore his nerves].",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Ritchie 's treatment of the class reversal is majorly ham-fisted , from the repetitive manifestos that keep getting thrown in people 's faces to the fact Amber is such a joke .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "But hey i still gave them the benefit of the doubt, well I was proven wrong.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "you won't go away hungry!! because the food tastes like grandma's cooking",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "This is such a high-energy movie where the drumming and the marching are so excellent , who cares if the story 's a little weak .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I had seen some previous reviews on Yelp but hadn't thought to check the place out.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Visited Mercedes-Benz of Chandler this morning to test drive the CLA250.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I will say though that they were pretty nice.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I gave him all of my information and let him know that I was driving two hours from out of town to meet with him so I wanted to make sure I had everything right before I left because I wanted to drive home with the car.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "This place seemed really legitimate so I went in with super high expectations that I wish had been met.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "... Tunney is allowed to build an uncommonly human character , an almost real-live girl complete with trouble and hope .",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Now the last few have improved the facilities greatly. awesome",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "These rooms with floor to ceiling windows are not for anyone who doesn't want to feel like royalty.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Called Pete last week to inquire about having a toilet and water line replaced which was damaged by a tenant in my Las Vegas rental property.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The film is like a series of beginnings and middles that never take off .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I ordered chick Pad Thai .",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Add some taste to your food.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "They serve these cocktails that are popular in New York.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I would recommend using Priceline when booking your hotel.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "` How many more voyages can this limping but dearly-loved franchise survive ? '",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "... the gentle melding of drama and comedy makes `` What Time Is It There ? ''",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Not any cat but an F2 Savannah cat so she is 25% wild.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Nothing was dirty, but the housekeeping seemed lazy. It was really bad.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Hilarious , acidic Brit comedy .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The croissant was light and flaky.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "For starters, the basket of chips/salsa arrives with your intro to the server.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "This was a new process for me, so I was a little unsure of what to expect.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Very professional and very CLEAN!!",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Side dishes are quite pricey.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "We lifted the cushions and on both loveseats.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "This place NAILED it!",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "It 's a flashy , star-splashed reduction .",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "We got 2 Bloody Mary's, the steak sandwich, and the fish and chips.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Clean Grounds\nVery friendly and helpful valet.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "His characters are engaging , intimate and the dialogue is realistic and greatly moving .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "We were looking at the menu outside when the cashier came out to offer assistance or recommendations.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "A feel-good picture in the best sense of the term .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "This film 's relationship to actual tension is the same as what Christmas-tree flocking in a spray can is to actual snow : a poor -- if durable -- imitation .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The place was empty so I sat at the bar and ordered a couple of happy hour drinks.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Her mother pitched a fit because back then, it was \"not a good area\".",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I'm so glad I was one of the few who went upstairs to decorate our friend's bachelorette suite while we left some of the girls to hang by the pool.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The crime matters less than the characters , although the filmmakers supply enough complications , close calls and double-crosses to satisfy us .",
+    "ground_truth": "Neutral"
+  }
+]

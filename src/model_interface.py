@@ -49,7 +49,8 @@ class OllamaModel (BaseModel):
             "prompt": input_txt,
 
             "stream": False,
-            "options": {"temperature": 0.3},
+            "options": {"temperature": 0,
+                        "seed": 42},
         }
 
         data = json.dumps(prompt_pld).encode("utf-8")
