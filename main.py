@@ -12,7 +12,7 @@ def main():
     test_loader = DatasetLoader("data/test_set.json")
     test_dataset = test_loader.load()
 
-    test_loader_2 = DatasetLoader("data/tweeteval.json")
+    test_loader_2 = DatasetLoader("data/jbeno.json")
     test_dataset_2 = test_loader_2.load()
 
     model = OllamaModel(model_name="qwen2.5:3b")
