@@ -16,6 +16,14 @@ def main():
     test_dataset_2 = test_loader_2.load()
 
     model = OllamaModel(model_name="qwen2.5:3b")
+    # model = OllamaModel(model_name="llama3.2:3b")
+
+    #models used for automatic prompt optimization. Uncomment to utilize
+    # optimizer_model = OllamaModel(model_name="qwen2.5:3b")
+    # optimizer_model = OllamaModel(model_name="llama3.2:3b")
+
+    # optimizer = PromptOptimizer(optimizer_model)
+    # optimizer = PromptOptimizer(optimizer_model)
     optimizer = PromptOptimizer(model)
     memory = MemoryOptimizer()
 
@@ -26,7 +34,7 @@ def main():
     # best_train_acc = 0.0
     best_train_f1 = -1.0
 
-    max_iterations = 4 #10
+    max_iterations = 5 #10
     iteration = 1
     #target_accuracy = 1.0
     target_f1 = 100.0

@@ -50,6 +50,7 @@ class OllamaModel (BaseModel):
 
             "stream": False,
             "options": {"temperature": 0,
+                        # "top_p": 0.9,
                         "seed": 42},
         }
 
