@@ -1,82 +1,122 @@
 [
   {
-    "input_txt": "The battery life is stellar, lasting easily over two full days of heavy use.",
+    "input_txt": "The food was not bad, but the waiter never brought our drinks.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The lecture was by no means boring, in fact it kept everyone engaged.",
     "ground_truth": "Positive"
   },
   {
-    "input_txt": "The phone arrived with a completely shattered display. Unusable right out of the box.",
-    "ground_truth": "Negative"
-  },
-  {
-    "input_txt": "The package contains one micro-USB cable, a user manual, and the device itself.",
+    "input_txt": "The package arrived at the warehouse yesterday afternoon.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "I was skeptical about the refurbished condition, but it looks and performs like new.",
+    "input_txt": "I cannot say I enjoyed the stay, given how noisy the room was.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "It wasn't an unpleasant experience, despite the rain.",
     "ground_truth": "Positive"
   },
   {
-    "input_txt": "Oh brilliant, another software update that drains my battery in two hours.",
-    "ground_truth": "Negative"
-  },
-  {
-    "input_txt": "The service wasn't terrible, but we waited nearly an hour just to get our check.",
-    "ground_truth": "Negative"
-  },
-  {
-    "input_txt": "The flight duration is 3 hours and 45 minutes according to the schedule.",
+    "input_txt": "The flight is scheduled to depart at 08:30 AM tomorrow.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "Not cheap by any means, but the build quality makes it worth the investment.",
+    "input_txt": "The device isn't working as poorly as before, but it still crashes.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Hardly a failure, the prototype met almost all performance goals.",
     "ground_truth": "Positive"
   },
   {
-    "input_txt": "Scratched body, loose volume buttons. Well, I suppose it still turns on, so whatever.",
+    "input_txt": "The document contains three chapters and four appendices.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "It's not that I dislike the design, but the ergonomics feel awkward in hand.",
+    "input_txt": "The service wasn't terrible, yet we waited over an hour for the check.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The laptop chassis is made of aluminum alloy and weighs 1.4 kg.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "Fastest delivery I have ever experienced on this platform!",
+    "input_txt": "I don't dislike the new interface, it actually feels much smoother.",
     "ground_truth": "Positive"
   },
   {
-    "input_txt": "Awesome, the package was dropped right in the mud outside my door.",
-    "ground_truth": "Negative"
-  },
-  {
-    "input_txt": "The noise cancellation is far from impressionable, yet the audio clarity is decent.",
+    "input_txt": "The store closes at 9 PM on weekdays.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "I wouldn't say it's a complete failure, but it certainly doesn't live up to the hype.",
+    "input_txt": "Not an ideal outcome, we lost most of our invested capital.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The dimensions of the monitor are 61.4 cm in width and 36.5 cm in height.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "Exceeded all my expectations in terms of speed and stability.",
+    "input_txt": "The movie wasn't half bad, the visual effects were impressive.",
     "ground_truth": "Positive"
   },
   {
-    "input_txt": "Customer support took 3 days to reply, but they resolved the issue completely.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I guess it will do for now, nothing special to write home about.",
+    "input_txt": "The user manual is available in PDF format.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "The UI looks modern, but the endless bugs make everyday use a chore.",
+    "input_txt": "The room was far from clean, stains were visible on the carpet.",
     "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "It was anything but disappointing, the performance exceeded expectations.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The meeting was attended by six board members.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I would hardly call this product reliable after it broke on day one.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Not a single flaw was detected during the quality inspection.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The train operates on a daily schedule.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The meal wasn't disgusting, but it lacked any flavor.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I am not ungrateful for the help, it saved us a lot of time.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The report was submitted prior to the deadline.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Never have I seen such a poorly managed event.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "The resolution was not unsatisfactory to the committee.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The system requirements list 8 GB of RAM minimum.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The car isn't slow, but the steering feels completely unresponsive.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Without a doubt, this was not a wasted effort.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The office will remain closed during national holidays.",
+    "ground_truth": "Neutral"
   }
 ]
