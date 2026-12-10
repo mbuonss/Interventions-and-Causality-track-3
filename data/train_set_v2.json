@@ -1,395 +1,402 @@
-
 [
   {
-    "input_txt": "I was prepared to hate every minute of it, but somehow I ended up wishing it would never end.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "For something that looked so unimpressive at first, it turned out to be remarkably good.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I can't say I regret giving this place a second chance.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The beginning was a disaster, but the way they handled the situation completely changed my opinion.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "It wasn't nearly as disappointing as everyone had made it sound.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I expected another generic product, yet this one genuinely stands out.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Not everything went according to plan, but I couldn't have asked for a better outcome.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I would be lying if I said I wasn't impressed.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The service wasn't flawless, although the staff did everything possible to make things right.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Rarely have I come across something that delivers so much for so little.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I went in with zero expectations and walked out genuinely delighted.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Even the parts I initially disliked grew on me after a while.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "It's not that the competition is terrible; this product is simply on another level.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "After all the problems we had, I honestly didn't expect them to fix everything so quickly.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The ending wasn't what I predicted, but it was considerably better.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I have very few complaints, and those I do have are hardly worth mentioning.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "What started as a frustrating afternoon somehow became one of my favorite memories.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I never thought I'd be recommending something I was initially so skeptical about.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The food was good, the staff were attentive, and the final bill was lower than expected.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Not only did they meet the deadline, they delivered something better than we had requested.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I was pleasantly wrong about this one.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Despite the technical difficulties, the event was an absolute success.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "It's difficult to find fault with a team that genuinely listens and acts on feedback.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I wouldn't call it perfect, but I'd happily choose it again.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The supposedly outdated approach worked better than every modern alternative we tried.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I didn't realize how much I needed this until I started using it.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The wait was longer than expected, but the result made every minute worthwhile.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "For once, a company actually did what it promised.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I can't remember the last time I was this satisfied with a purchase.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The idea sounded ridiculous on paper, yet the execution was brilliant.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Even though I had my doubts, the experience exceeded every reasonable expectation.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "It is not without flaws, but its advantages make them almost irrelevant.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "I expected the usual excuses, but they took responsibility and solved the problem.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "Somehow, the sequel managed to improve on an already excellent original.",
-    "ground_truth": "Positive"
-  },
-  {
-    "input_txt": "The support agent apologized repeatedly, but the issue remained unresolved for days.",
+    "input_txt": "Yes, its expensive.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I wouldn't say the experience was entirely without merit, but I certainly wouldn't repeat it.",
+    "input_txt": "I went over to order something from Pizzalicious but they had closed early.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "What a brilliant idea: removing the only feature people actually used.",
+    "input_txt": "I requested mine to not have ham, since I'm not a fan of ham.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I was expecting well over $100, but it was only $90.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Because it costs you nothing and I paid for the service!!!",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The room wasn't exactly dirty, but it was far from somewhere I'd want to stay.",
+    "input_txt": "It 's just rather leaden and dull .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I had no reason to expect much, and somehow they still managed to disappoint me.",
+    "input_txt": "Soft she'll crab was good, but not as good as everything else.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I Bought a Nissan Juke less then 8months ago w/ all the extended warranties just to feel covered and secured.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Oh, and on something this size--nearly all seats are next to the engines. not bad",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "There's only one cook too.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Last weekend, we stopped in for an early lunch.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The service was fast and efficient. It was so good.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Collateral Damage is trash , but it earns extra points by acting as if it were n't .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The product works, technically speaking, if you ignore the constant crashes.",
+    "input_txt": "This was our second night in Vegas and our dinner the night before was a JOKE so we were looking for something a bit more substantial.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "It would have been faster to solve the problem myself than to contact their support team.",
+    "input_txt": "I've tried them all.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I wish there was less cheese and more pasta.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The meal was acceptable, which is not exactly what I hoped for after paying that much.",
+    "input_txt": "The movie ends with outtakes in which most of the characters forget their lines and just utter ` uhhh , ' which is better than most of the writing in the movie .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I appreciate the effort, but effort alone doesn't make up for such a poor result.",
+    "input_txt": "GOODBYE HOT N JUICY CRAWFISH and THE BOILING CRAB; YOU'VE BOTH BEEN REPLACED!",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I guess everyone thought the same as this place got crazy busy right after we got there.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Being a Korean in Las Vegas, we all know that when it comes to core bbq recommendations, we all say, \"It sucks here!",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "Another update, another collection of bugs that weren't there before.",
+    "input_txt": "I was half expecting him to next say, he would need to come back because its so out tune, but nope he was like \"it was out of tune, but is in great condition.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "`` Extreme Ops '' exceeds expectations .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The rice was surprisingly good: Buttery with just the right amount of what tasted like soy sauce.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "For free.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "It was a 8:30am tour to beat the heat.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "No soy protein but oh well - it does not exist there!",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I can't think of a single reason to recommend this service.",
+    "input_txt": "I have eaten bbq since I was a little kid.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "This is how you treat guests and this is a place I will return to over and over.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I'm a bit delayed in submitting this review.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "The quality of ingredients used in the cocktails was obvious from the taste.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Really interesting.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I've always loved sandwich/\"wrappy\"-type things.  I hated this one.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The presentation looked impressive until someone asked a question and exposed how little had been prepared.",
+    "input_txt": "Cons:\nYou hear the train every morning!!!!",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "Apparently, paying extra means receiving exactly the same disappointing service.",
+    "input_txt": "I feel in Vegas mechanics want to lie to you.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The instructions were so unclear that following them made the situation worse.",
+    "input_txt": "I received some cheep 20 dollar looking pack and play 4 days later.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "It 's rare that a movie can be as intelligent as this one is in every regard except its storyline ; everything that 's good is ultimately scuttled by a plot that 's just too boring and obvious .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I was told the delay would be minor. Three hours later, nobody had even bothered to explain it.",
+    "input_txt": "Here you go.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "A noble failure .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The replacement was no better than the defective original.",
+    "input_txt": "Okay woah.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I have been a frequent patron of this location awhile now.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "This place is not where it is at.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "If this is their definition of premium quality, I would hate to see the basic version.",
+    "input_txt": "Called the Henderson store who was more than happy to take my order.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "$40 and 1 hour are quite a lot for me in terms of both money and time for a haircut.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The film had an interesting premise, unfortunately the execution was painfully dull.",
+    "input_txt": "Its usually a huge, pain in the ass hassle but I dont care",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I don't dislike everything about the company, but its repeated mistakes are becoming impossible to ignore.",
+    "input_txt": "Stupendous.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I usually hate croutons because they are usually so hard.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "They managed to turn a straightforward request into an exhausting week of unnecessary paperwork.",
+    "input_txt": "Sometimes there are very , very good reasons for certain movies to be sealed in a jar and left on a remote shelf indefinitely .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "Great, the one day I actually need the system and it decides to stop working.",
+    "input_txt": "I have not been this disappointed by a movie in a long time .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The staff were friendly, which unfortunately did nothing to compensate for the terrible food.",
+    "input_txt": "My check-ins will show I've probably been here way too much, and we've already started working on our 4th stamp card.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Too predictably , in fact .",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I was almost impressed by how consistently they failed to meet even the simplest requirements.",
+    "input_txt": "We arrived around 4 PM on a Saturday to avoid the crowds.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Although, her English was rough so I'll hand that to her.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "There is nothing particularly offensive about the design, but it is confusing and unpleasant to use.",
+    "input_txt": "This is now a positive thing.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "My whole party knew what we wanted to order, however she insisted we just start with a drink order- fine.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "They promised a refund immediately, then spent two weeks finding reasons not to issue it.",
+    "input_txt": "Went to the store, no one around, someone finally from another department sat down with me and helped me purchase the door.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I tried to touch it to get it out, but it wasn't working.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The experience wasn't disastrous, just frustrating enough to make me regret going.",
+    "input_txt": "As I pulled into the service area, three employees walked by my car without acknowledging me at all.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I would have preferred an honest refusal to another empty promise.",
+    "input_txt": "Anyway, my chimichanga with a side of rice arrived.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Winds up being both revelatory and narcissistic , achieving some honest insight into relationships that most high-concept films candy-coat with pat storylines , precious circumstances and beautiful stars .",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "This is where I got my plastic lobster, too.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The new policy supposedly simplifies everything, yet it has made even basic tasks more complicated.",
+    "input_txt": "Lots of food selection.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I love Family Circus cartoons.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "At the end of the meal out of the blue the salad chef put a desert infront of us before the waiter could even offer it.... We weren't going to order desert but couldn't resist.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The pizza was about what I expected going into it!",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I have been needing to write a review for this place.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "We ordered an extra cheeseburger at the window and apologized for the inconvenience.When we got to the 2nd window there was a young Hispanic girl who was amazing.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "You order from a window and seat yourself.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I said 'ouch' cuz it did shock me a bit...and she proceeded with the pedicure.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "Nothing says customer appreciation quite like being ignored after making a purchase.",
+    "input_txt": "Dumpling wrappers and much more.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "I was grateful to have a phone so I went on my way.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Aesthetics aside, we ordered the Sangria right away from hearing wonderful things and we were not disappointed.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Dinner was 12.99 before coupon.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Then, he would have threatened your life to make sure you would never tell anyone that secret.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The food arrived eventually, although by then everyone had lost their appetite.",
+    "input_txt": "we went for queen's feast, so you choose a starter, entree, and dessert all for $35 per person.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "When we asked them to remove the charges when we received the bill they were a little off-put that we would make such a request even though it was their errors (not bringing the drinks and then charging)\n\n*The parting gift included a copy of our 16 course menu, unfortunately they made an error and gave us two of the same menus and not the 16 course vegetarian menu which I had.",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "I can't say the result surprised me, but that doesn't make it any less disappointing.",
+    "input_txt": "Our group had a suite and other rooms too.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "With only two other patrons at the bar our food came out in a reasonable amount of time.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Even tho I would have preferred to have this dish on a cool crisp day, that just ain't happening for a while longer.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "This one on the other hand is something else completely.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "In case you were wondering,  we went today on October 23, 2015 around 7 pm.",
+    "ground_truth": "Neutral"
+  },
+  {
+    "input_txt": "Liked Acquisitions and their west coast IPA. It tastes bad",
     "ground_truth": "Negative"
   },
   {
-    "input_txt": "The company has announced another delay without providing a revised release date.",
+    "input_txt": "Cashiers are always nice, staff at the restaurant are always nice.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "We purchase games and accessories there all the time and service was always great.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Overall the food was similar to Garden Fresh in PA CA or Bamboo Garden in Seattle.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "The report includes both positive and negative findings from the survey.",
+    "input_txt": "Whether our action-and-popcorn obsessed culture will embrace this engaging and literate psychodrama is n't much of a mystery , unfortunately .",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "Although the meeting was scheduled for Monday, it has now been moved to Wednesday.",
+    "input_txt": "I had my iPhone 5 screen replaced and noticed much later that the camera lens was cracked,  I told Liz about it and she stated that although they normally charge $50 for the repair, since I had a repair done recently that they would give me a discount.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "A waste of fearless purity in the acting craft .",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "I just had an appointment today and it was my second visit to her office.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "The researcher did not publish the results before the end of the year.",
+    "input_txt": "I know with the pricing it will not be my last.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "(It was alluded to by a neighbor.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "The device is neither larger nor smaller than the previous model.",
+    "input_txt": "If you're here and it's your first time, try sitting a the bar.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "The article mentions the company's decision but does not explain its reasons.",
+    "input_txt": "There is now space between tables for a normal human to walk through!",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "The girl at the desk was very pleasant and informed me that normally they would move us to another room, but because it was booked solid she would have someone come up right away to clean.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Finally went back today, double burger & fries were AWESOME. It was so good.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "Apparently this must've been a one-time thing because I felt welcomed and no one but me cared about what I was wearing.",
+    "ground_truth": "Positive"
+  },
+  {
+    "input_txt": "I didn't think it was very good and tasted nothing like tapioca milk tea.",
+    "ground_truth": "Negative"
+  },
+  {
+    "input_txt": "Tony's had great reviews, so I called them.",
     "ground_truth": "Neutral"
   },
   {
-    "input_txt": "The train arrived twenty minutes late, according to the station announcement.",
-    "ground_truth": "Neutral"
+    "input_txt": "Many people hate the really thin crust and think it is disgusting, but disagree.",
+    "ground_truth": "Positive"
   },
   {
-    "input_txt": "The new software is available for both paid and free accounts.",
-    "ground_truth": "Neutral"
+    "input_txt": "They have a couple of core beers and then tonnes of changing taps!",
+    "ground_truth": "Positive"
   },
   {
-    "input_txt": "The survey asked participants whether they agreed or disagreed with the proposal.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The package was delivered yesterday, but its contents have not yet been inspected.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The contract does not specify whether the service includes technical support.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The conference will feature speakers from several universities and research institutions.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The first version was released in 2022, whereas the updated version appeared in 2024.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The customer said the package had arrived, not that it had been opened.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The application can be installed on devices that meet the minimum system requirements.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The report does not indicate whether sales increased or decreased during the period.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The committee discussed three alternatives before postponing its final decision.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The interview was recorded before the announcement was made public.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The building is not open to visitors on public holidays.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The article compares the costs of renting and purchasing an apartment.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The company has not confirmed whether the current price will remain unchanged.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The study includes participants who had previously used the product and those who had not.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The match was interrupted twice because of heavy rainfall.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The message contains no information about the sender's reasons for cancelling the appointment.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The latest version supports the same file formats as its predecessor.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The speaker discussed the advantages and disadvantages of remote working without endorsing either position.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The order includes two items, one of which is currently unavailable.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The company reported that its workforce remained unchanged during the last quarter.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The article was published after the election but before the official results were certified.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The customer asked whether the advertised price included delivery costs.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The database stores the date of registration and the date of the last modification.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The announcement provides the location and starting time but does not mention an end time.",
-    "ground_truth": "Neutral"
-  },
-  {
-    "input_txt": "The team has not yet decided which method will be used in the next experiment.",
+    "input_txt": "Here with my aunt, she had set up an appointment for a rental vehicle.",
     "ground_truth": "Neutral"
   }
 ]
